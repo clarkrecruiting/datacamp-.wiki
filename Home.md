@@ -1,0 +1,5 @@
+Welcome to the datacamp- wiki!
+
+The basic ideas is to create a profile management strategy for forex on oanda. 
+The profile strategy is going to begin by using auto charts to determine the direction of the instrument. 
+The strategy will use diversification to help lower the risk level of the profilo. 
