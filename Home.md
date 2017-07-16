@@ -13,6 +13,8 @@ Report Components
 
 
 The portfolio report could be compared against the risk free rate of returns for a portfolio evaluation. 
+datacamp-/annualized sharp ratio
+
 
 
 
