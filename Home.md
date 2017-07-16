@@ -5,10 +5,18 @@ The profile strategy is going to begin by using auto charts to determine the dir
 The strategy will use diversification to help lower the risk level of the profilo.  A portfolio optimization strategy will be built based off two datacamp classes. 
 
 Report Components 
+* returns 
+* arithmetic mean  mean(sp500_returns) 
+* Geometric  Return  mean.geometric(sp500_returns)
+* volatility sd(sp500_returns) 
+* Sharpe ratio 
 
-returns 
-arithmetic mean  mean(sp500_returns) 
-Geometric  Return  mean.geometric(sp500_returns)
-volatility sd(sp500_returns) 
-Sharp ration 
+
+The portfolio report could be compared against the risk free rate of returns for a portfolio evaluation. 
+
+
+
+
+
+
 
